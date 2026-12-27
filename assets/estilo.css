@@ -110,7 +110,8 @@ h1 { font-size: clamp(3rem, 1.6rem + 7vw, 6rem); line-height: .95; letter-spacin
 .custo-grade { display: grid; gap: 2.5rem; padding-block: 4rem; }
 .preco { margin-top: 1.5rem; font-size: clamp(1.375rem, 1.2rem + .9vw, 1.875rem); line-height: 1.3; max-width: 26ch; }
 .preco strong { display: block; color: var(--amarelo); font-size: clamp(6rem, 4rem + 9vw, 11rem); font-weight: 800; line-height: .9; letter-spacing: -.05em; margin-bottom: .75rem; }
-.sem { margin-top: 1rem; font-size: clamp(1.1875rem, 1.1rem + .5vw, 1.4375rem); font-weight: 700; text-wrap: balance; }
+.sem { margin-top: 1rem; font-size: clamp(1.1875rem, 1.1rem + .5vw, 1.4375rem); font-weight: 700; }
+.sem span { display: inline-block; }
 .nota {
   align-self: center;
   width: 100%;
@@ -119,8 +120,8 @@ h1 { font-size: clamp(3rem, 1.6rem + 7vw, 6rem); line-height: .95; letter-spacin
   background: var(--papel);
   color: var(--tinta);
   --dente: 12px;
-  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100%;
-  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100%;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100% repeat-x;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100% repeat-x;
 }
 .nota h3 { padding-bottom: 1rem; font-size: 1.375rem; font-weight: 800; line-height: 1.2; }
 .nota dl > div {
