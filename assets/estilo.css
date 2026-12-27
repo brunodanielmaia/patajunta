@@ -120,6 +120,7 @@ h1 { font-size: clamp(3rem, 1.6rem + 7vw, 6rem); line-height: .95; letter-spacin
   background: var(--papel);
   color: var(--tinta);
   --dente: 12px;
+  clip-path: inset(0 0 1.5px); /* remove o fio de arredondamento sob o picote */
   -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100% repeat-x;
   mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--dente)) 100% repeat-x;
 }
